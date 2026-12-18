@@ -1,0 +1,24 @@
+{
+  "thumbs": {
+    "white duck.png": "/thumbs/white-duck.webp",
+    "auto.png": "/thumbs/auto.webp",
+    "airbuds.png": "/thumbs/airbuds.webp",
+    "Aiprodcast.png": "/thumbs/aiprodcast.webp",
+    "Braclete.png": "/thumbs/braclete.webp",
+    "islam.png": "/thumbs/islam.webp",
+    "myintro.png": "/thumbs/myintro.webp",
+    "thumbnail.png": "/thumbs/thumbnail.webp",
+    "ali-imran-portrait.png": "/thumbs/ali-imran-portrait.webp"
+  },
+  "previews": {
+    "white duck family.mp4": "/previews/white-duck-family.mp4",
+    "autoscale.mp4": "/previews/autoscale.mp4",
+    "airbuds.mp4": "/previews/airbuds.mp4",
+    "pordcast.mp4": "/previews/pordcast.mp4",
+    "braclete.mp4": "/previews/braclete.mp4",
+    "islam.mp4": "/previews/islam.mp4",
+    "my intro.mp4": "/previews/my-intro.mp4",
+    "showreel.mp4": "/previews/showreel.mp4"
+  },
+  "generatedAt": "2026-12-18T14:44:27.946Z"
+}

@@ -1,75 +1,97 @@
-# ALI IMRAN — AI VIDEO CREATOR & VIDEO EDITOR PORTFOLIO
+<div align="center">
 
-A production-ready, international agency-grade personal portfolio built specifically for **Ali Imran**.
+# Ali Imran — Portfolio
 
----
+**AI video creator & video editor** — showreel, projects, and contact in one fast Next.js site.
 
-## 🌟 Visual Identity & Design Highlights
-- **Obsidian & Deep Forest Green Palette**: `#071109`, `#101A11`, with `#A8F542` (neon lime) and `#78B82A` (accent green).
-- **Cinematic Preloader**: Animated telemetry initialization, progress counter (0-100%), and oversized glowing `PORTFOLIO` typography.
-- **Centerpiece Hero**: Features **Ali Imran's actual uploaded photograph** framed inside a camera HUD viewfinder (`REC [●] 4K`, `ISO 400`, `60FPS`, radial ambient backlight glow, and depth shadows).
-- **Interactive Background**: HTML5 canvas rendering glowing neon particles and constellations reacting to mouse movement with subtle film grain and grid scanlines.
-- **Dedicated Showreel Cinema**: Ultra-widescreen cinematic player with soundwave visualizer and instant modal playback.
-- **Filterable Projects Archive**:
-  - `White Duck Family` (AI Animated Stories)
-  - `Auto Scale ASMR` (Automotive Visuals & Sound)
-  - `AI Ads & Product Videos` (AI Commercials & UGC)
-  - Plus cinematic sci-fi teasers, luxury perfume commercials, and viral retention shorts.
-- **Creative Process**: 3-step interactive roadmap (`01 UNDERSTAND`, `02 CREATE`, `03 REFINE`) with connecting laser beam.
-- **Instant Contact System**:
-  - Direct WhatsApp 1-tap chat button (`03091275913` / `wa.me/923091275913`)
-  - Direct Email (`mirzaaliimran13@gmail.com`)
-  - LinkedIn (`linkedin.com/in/ali-imran-679148318`)
-  - Threads (`threads.com/@ghost._.exe0`)
-  - Interactive Project Inquiry Brief Form with celebratory confetti.
+[![Live demo](https://img.shields.io/badge/Live_demo-ali--imran--portfolio-78B82A?style=for-the-badge)](https://ali-imran-portfolio-five.vercel.app)
+[![Next.js 15](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![React 19](https://img.shields.io/badge/React-19-149eca?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
+[![Tailwind CSS 4](https://img.shields.io/badge/Tailwind-4-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Deployed on Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/)
+
+[Report a bug](../../issues) · [Request a feature](../../issues)
+
+</div>
 
 ---
 
-## 🚀 How to Run & Develop
+## Overview
 
-1. **Install Dependencies** (already done):
-   ```bash
-   cd "C:\Users\Ali Imran\.gemini\antigravity\scratch\ali-imran-portfolio"
-   npm install
-   ```
+Personal portfolio for **Ali Imran** — cinematic preloader, project archive with video previews, showreel player, services, process, and a contact flow with WhatsApp and project brief.
 
-2. **Start Dev Server** (Next.js):
-   ```bash
-   npm run dev
-   ```
-   Open **http://localhost:3000** in your browser.
-
-3. **Build for Production**:
-   ```bash
-   npm run build
-   npm start
-   ```
-
-4. **Deploy on Vercel**: Connect the repo — framework is auto-detected as **Next.js**. Commit `public/thumbs/` and `public/previews/` (generated once via `npm run optimize:assets`).
-
-5. **Regenerate lightweight media** (after adding new PNG/MP4 in `public/`):
-   ```bash
-   npm run optimize:assets
-   ```
-   This creates WebP thumbnails (~100–280KB) and 10s 640px preview clips for hover playback.
+| | |
+| --- | --- |
+| **Stack** | Next.js App Router, React, Tailwind CSS, Framer Motion |
+| **Media** | WebP thumbnails + short MP4 hover previews (`npm run optimize:assets`) |
+| **Deploy** | Vercel (Next.js auto-detected) |
 
 ---
 
-## 🎬 How to Add or Swap Your Real MP4 Videos
+## Quick start
 
-All project data, video URLs, and portfolio settings are centralized in:
-`src/data/portfolioData.js`
+```bash
+git clone https://github.com/venumstrike39/ali-imran-portfolio.git
+cd ali-imran-portfolio
+npm install
+npm run dev
+```
 
-To add your own MP4 video:
-1. Place your `.mp4` file into the `public/` directory (e.g. `public/my-showreel.mp4`).
-2. Open `src/data/portfolioData.js`.
-3. Update `videoUrl`:
-   ```javascript
-   videoUrl: "/my-showreel.mp4"
-   ```
-   Or paste your Vimeo, Cloudflare Stream, or YouTube/direct MP4 URL.
+Open [http://localhost:3000](http://localhost:3000).
+
+**Production**
+
+```bash
+npm run build
+npm start
+```
+
+**Regenerate optimized media** (after adding assets under `public/`):
+
+```bash
+npm run optimize:assets
+```
 
 ---
 
-## 📱 Mobile & Tablet Responsiveness
-Fully optimized for mobile devices, tablets, and ultra-wide desktop monitors with dynamic drawer menus, responsive touch targets, and hardware-accelerated animations.
+## Project structure
+
+```
+src/
+  app/              # Layout, globals, page
+  components/       # UI sections (Hero, Projects, Contact, …)
+  data/
+    portfolioData.js   # Copy, projects, videos, contact — single source of truth
+public/
+  thumbs/           # WebP thumbnails
+  previews/         # Short preview clips
+```
+
+To add or swap a video, put the file in `public/` (or use an external URL) and update `videoUrl` in `src/data/portfolioData.js`.
+
+---
+
+## Features
+
+- Filterable project gallery with category tabs
+- Modal showreel / project playback
+- Responsive layout (mobile drawer, touch-friendly targets)
+- Neon / forest-green visual system aligned with brand
+- Contact: WhatsApp, email, LinkedIn, Threads, inquiry form
+
+---
+
+## Connect
+
+| Channel | Link |
+| --- | --- |
+| Portfolio | [ali-imran-portfolio-five.vercel.app](https://ali-imran-portfolio-five.vercel.app) |
+| Email | [mirzaaliimran13@gmail.com](mailto:mirzaaliimran13@gmail.com) |
+| WhatsApp | [wa.me/923091275913](https://wa.me/923091275913) |
+| LinkedIn | [linkedin.com/in/ali-imran-679148318](https://linkedin.com/in/ali-imran-679148318) |
+
+---
+
+## License
+
+Private portfolio project. All video and visual assets belong to Ali Imran unless stated otherwise.
